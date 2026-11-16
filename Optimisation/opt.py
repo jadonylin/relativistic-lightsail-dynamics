@@ -158,7 +158,7 @@ def thermal_domination(params,gradn):
     grating = absorbing_grating(params)
         
     dadϵ, dadϑ = flex.dabsorption(grating, strain=0., temp=0., material=parameters.material) 
-    condition = 1 + alpha*dadϵ/dadθ
+    condition = alpha*dadϵ/dadθ
     return condition
 
 def thermal_domination_plus(params,gradn):
@@ -171,7 +171,7 @@ def thermal_domination_plus(params,gradn):
     grating = absorbing_grating(params)
         
     dadϵ, dadϑ = flex.dabsorption(grating, strain=0., temp=0., material=parameters.material) 
-    condition = 1 + alpha*dadϵ/dadθ
+    condition = alpha*dadϵ/dadθ
     return condition
 
 def thermal_domination_minus(params,gradn):
@@ -184,7 +184,7 @@ def thermal_domination_minus(params,gradn):
     grating = absorbing_grating(params)
         
     dadϵ, dadϑ = flex.dabsorption(grating, strain=0., temp=0., material=parameters.material) 
-    condition = 1 + alpha*dadϵ/dadθ
+    condition = alpha*dadϵ/dadθ
     return -condition
 
 def global_optimise(objective_fom, opt_hyperparams,
